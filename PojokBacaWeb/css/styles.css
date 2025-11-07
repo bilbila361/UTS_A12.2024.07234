@@ -1,0 +1,219 @@
+
+:root {
+  --bg: #f7f7f8;
+  --card: #ffffff;
+  --accent: #2b6cb0;
+  --muted: #6b7280;
+  --radius: 12px;
+  --container: 1100px;
+}
+
+/* Reset & Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: wheat
+  color: #111;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI";
+}
+
+.container {
+  max-width: var(--container);
+  background-color: lightblue;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(90deg, #ffffff 0%, lightblue 100%);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.main-nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: var(--muted);
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: var(--accent);
+}
+
+/* Hero */
+.hero {
+  padding: 3rem 0;
+}
+
+.hero-inner {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-text h2 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.lead {
+  color: var(--muted);
+}
+
+.hero-image {
+  flex: 1;
+  height: 160px;
+  border-radius: var(--radius);
+  background-image: linear-gradient(135deg, #e2e8f0, #c7d2fe);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  background: var(--accent);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.small-btn {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.4rem 0.6rem;
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Koleksi */
+.koleksi {
+  padding: 2rem 0;
+}
+
+.grid {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+.card img {
+width: 100%;
+height: auto;
+object-fit: cover;
+border-radius: var(--radius);
+margin-bottom: 0.75rem;
+}
+
+.card h4 {
+  margin: 0.5rem 0;
+}
+
+.thumb {
+  font-size: 2rem;
+}
+
+/* Acara */
+.acara {
+  padding: 2rem 0;
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,0.02));
+}
+
+.events {
+  display: grid;
+  gap: 1rem;
+}
+
+.event {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+/* Form Kontak */
+.contact-form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 480px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-top: 0.5rem;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+
+/* Footer */
+.site-footer {
+  padding: 1.25rem 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.small {
+  margin-top: 0.25rem;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .site-header .container {
+    padding: 0 1rem;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+
+  .main-nav a {
+    margin-left: 0.6rem;
+  }
+}
+
+/* Utility */
+.hidden {
+  display: none;
+}
